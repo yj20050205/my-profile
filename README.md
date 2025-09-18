@@ -12,7 +12,7 @@
 ### 最喜歡的網站
  [threads](https://www.threads.com/?hl=zh-tw)
  
- ![threads](845645321651.png)
+ ![threads](threads-app-logo-icon-isolated-white-background_1017-45264.jpg)
 ### 我最喜歡的名言
  >Baby 我真的不懂 怎麼那麼邪惡
 眉宇之間的挑逗 讓我上了火
