@@ -10,9 +10,9 @@
 ### 座右銘
  *我是最台的台客自帶最歹的前奏*
 ### 最喜歡的網站
- [ChatGPT](https://chatgpt.com/)
+ [threads](https://www.threads.com/?hl=zh-tw)
  
- ![ChatGPT](845645321651.png)
+ ![threads](845645321651.png)
 ### 我最喜歡的名言
  >Baby 我真的不懂 怎麼那麼邪惡
 眉宇之間的挑逗 讓我上了火
